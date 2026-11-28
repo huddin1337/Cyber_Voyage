@@ -1,4 +1,4 @@
-```markdown
+
 # 🏠 Household Management Portal
 **Project Overview & Documentation**
 
@@ -95,7 +95,7 @@ To foster transparency and accountability, the system associates platform action
 
 | Login Page | Account Creation | User Selection & PIN Entry |
 | :---: | :---: | :---: |
-| ![Login Page](path/to/login-screenshot.png)<br>*[INSERT LOGIN PAGE SCREENSHOT HERE]* | ![Account Creation](path/to/account-creation.png)<br>*[INSERT ACCOUNT CREATION SCREENSHOT HERE]* | ![PIN Entry](path/to/pin-entry.png)<br>*[INSERT USER SELECTION AND PIN ENTRY SCREENSHOT HERE]* |
+| ![Login Page](path/to/login-screenshot.png)<br>*[LOGIN PAGE SCREENSHOT HERE]* | ![Account Creation](path/to/account-creation.png)<br>*[ ACCOUNT CREATION SCREENSHOT HERE]* | ![PIN Entry](path/to/pin-entry.png)<br>*[ USER SELECTION AND PIN ENTRY SCREENSHOT HERE]* |
 
 ---
 
