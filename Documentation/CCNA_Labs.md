@@ -6,15 +6,25 @@
 
 ## Lab Modules
 
-### 1. Networking Concepts - Part One
+### Networking Concepts - Part One
 * **Objective:** Summarize the core networking concepts covered in Part One.
 * **Key Notes / Configurations:**
-  ```text
-  ! Add your notes or commands here
+
+  <img width="804" height="663" alt="{FF9E592B-0ED5-4E2D-BF4A-5789DFF34E5F}" src="https://github.com/user-attachments/assets/cf9fa73b-cc55-4223-9dae-2c4d3ed45084" />
+<img width="656" height="217" alt="{853F1888-8BF2-49C0-BDAB-30A06608A827}" src="https://github.com/user-attachments/assets/b7a3b4e1-63e1-45d7-a41d-35e3616512ee" />
+
+ ```text
+I will be configuring the connection between NYEdge 1 and NYEdge 2. In the terminal, I configure the router's hostname. Then viewed the router's interfaces. We can see that the switches have Ethernet ports as well as serial ports.
+```
+
+```text
+! Add your notes or commands here
+
+```
 
 
 
-### 2. Networking Concepts - Part Two
+### Networking Concepts - Part Two
 
 * **Objective:** Summarize the core networking concepts covered in Part Two.
 * **Key Notes / Configurations:**
@@ -25,7 +35,7 @@
 
 
 
-### 3. IP Addressing and Virtualization Concepts
+### IP Addressing and Virtualization Concepts
 
 * **Objective:** Detail IPv4/IPv6 addressing schemes and virtualization fundamentals.
 * **Key Notes / Configurations:**
@@ -36,7 +46,7 @@
 
 
 
-### 4. Switching Fundamentals - Part One
+### Switching Fundamentals - Part One
 
 * **Objective:** Outline Layer 2 switching behavior, MAC address tables, and frame forwarding.
 * **Key Notes / Configurations:**
@@ -47,7 +57,7 @@
 
 
 
-### 5. Switching Fundamentals - Part Two
+### Switching Fundamentals - Part Two
 
 * **Objective:** Document switch port configurations, duplex/speed settings, and troubleshooting.
 * **Key Notes / Configurations:**
@@ -58,7 +68,7 @@
 
 
 
-### 6. Configuring VLANs - Part One
+### Configuring VLANs - Part One
 
 * **Objective:** Define VLAN creation, access port assignment, and verification commands.
 * **Key Notes / Configurations:**
@@ -69,7 +79,7 @@
 
 
 
-### 7. Configuring VLANs - Part Two
+### Configuring VLANs - Part Two
 
 * **Objective:** Detail 802.1Q trunking, native VLANs, and inter-VLAN routing configurations.
 * **Key Notes / Configurations:**
@@ -80,7 +90,7 @@
 
 
 
-### 8. Static and Dynamic Routing Principles
+### Static and Dynamic Routing Principles
 
 * **Objective:** Compare static routes, administrative distance, and dynamic routing behavior.
 * **Key Notes / Configurations:**
@@ -91,7 +101,7 @@
 
 
 
-### 9. Configure OSPFv2
+### Configure OSPFv2
 
 * **Objective:** Document single-area OSPFv2 setup, router IDs, and neighbor adjacency verification.
 * **Key Notes / Configurations:**
@@ -102,7 +112,7 @@
 
 
 
-### 10. FHRP Configuration and Verification
+### FHRP Configuration and Verification
 
 * **Objective:** Outline First Hop Redundancy Protocol (HSRP) active/standby gateway configurations.
 * **Key Notes / Configurations:**
@@ -113,7 +123,7 @@
 
 
 
-### 11. Static NAT Configuration
+### Static NAT Configuration
 
 * **Objective:** Detail inside/outside NAT interfaces and static one-to-one address translations.
 * **Key Notes / Configurations:**
@@ -124,7 +134,7 @@
 
 
 
-### 12. NTP Configuration
+### NTP Configuration
 
 * **Objective:** Record Network Time Protocol server/client synchronization and clock verification.
 * **Key Notes / Configurations:**
@@ -135,7 +145,7 @@
 
 
 
-### 13. DHCP Concepts, Configuration and Verification
+### DHCP Concepts, Configuration and Verification
 
 * **Objective:** Document DHCP address pools, excluded addresses, and relay agent setups.
 * **Key Notes / Configurations:**
@@ -146,7 +156,7 @@
 
 
 
-### 14. Network Traffic Management Using SNMP
+### Network Traffic Management Using SNMP
 
 * **Objective:** Outline SNMP versions, community strings/credentials, and MIB monitoring.
 * **Key Notes / Configurations:**
@@ -157,7 +167,7 @@
 
 
 
-### 15. Configuring Syslog for Switching and Routing
+### Configuring Syslog for Switching and Routing
 
 * **Objective:** Detail Syslog server targeting, severity levels, and timestamp logging.
 * **Key Notes / Configurations:**
@@ -168,7 +178,7 @@
 
 
 
-### 16. Remote Management Techniques
+### Remote Management Techniques
 
 * **Objective:** Document secure SSH configuration, VTY line restrictions, and local authentication.
 * **Key Notes / Configurations:**
@@ -179,7 +189,7 @@
 
 
 
-### 17. Using File Transfer Protocols on Routers
+### Using File Transfer Protocols on Routers
 
 * **Objective:** Record IOS image and configuration backups/restores using TFTP, FTP, or SCP.
 * **Key Notes / Configurations:**
@@ -190,7 +200,7 @@
 
 
 
-### 18. Network Management Tools
+### Network Management Tools
 
 * **Objective:** Summarize CDP, LLDP, and CLI diagnostic utilities used for network discovery.
 * **Key Notes / Configurations:**
@@ -201,7 +211,7 @@
 
 
 
-### 19. Applying Security Protocols
+### Applying Security Protocols
 
 * **Objective:** Detail AAA frameworks, password encryption, and device hardening practices.
 * **Key Notes / Configurations:**
@@ -212,7 +222,7 @@
 
 
 
-### 20. QoS for Routing Configuration Using PHB
+### QoS for Routing Configuration Using PHB
 
 * **Objective:** Outline Quality of Service classification, marking, and Per-Hop Behavior policies.
 * **Key Notes / Configurations:**
@@ -223,7 +233,7 @@
 
 
 
-### 21. Security Mitigation Techniques
+### Security Mitigation Techniques
 
 * **Objective:** Document Layer 2 security features including Port Security, DHCP Snooping, and DAI.
 * **Key Notes / Configurations:**
@@ -234,7 +244,7 @@
 
 
 
-### 22. Wireless Architecture and Application
+### Wireless Architecture and Application
 
 * **Objective:** Summarize WLAN topologies, WLC management, CAPWAP tunnels, and RF fundamentals.
 * **Key Notes / Configurations:**
@@ -245,7 +255,7 @@
 
 
 
-### 23. Rapid PVST+ Spanning Tree Protocol Lab
+### Rapid PVST+ Spanning Tree Protocol Lab
 
 * **Objective:** Detail root bridge election, port roles/states, PortFast, and BPDU Guard configurations.
 * **Key Notes / Configurations:**
