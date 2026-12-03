@@ -95,7 +95,7 @@ To foster transparency and accountability, the system associates platform action
 
 | Login Page | Account Creation | User Selection & PIN Entry |
 | :---: | :---: | :---: |
-| ![Login Page](path/to/login-screenshot.png)<br>*[LOGIN PAGE SCREENSHOT HERE]* | ![Account Creation](path/to/account-creation.png)<br>*[ ACCOUNT CREATION SCREENSHOT HERE]* | ![PIN Entry](path/to/pin-entry.png)<br>*[ USER SELECTION AND PIN ENTRY SCREENSHOT HERE]* |
+| ![Login Page](path/to/login-screenshot.png)<br>*[LOGIN PAGE HERE]* | ![Account Creation](path/to/account-creation.png)<br>*[ ACCOUNT CREATION HERE]* | ![PIN Entry](path/to/pin-entry.png)<br>*[ USER SELECTION AND PIN HERE]* |
 
 ---
 
@@ -114,4 +114,49 @@ The long-term vision is to establish the **Household Management Portal** as the 
 
 By combining individual user profiles, centralized data, practical home tools, and historical activity tracking on private local hardware, the platform aims to deliver a **centralized, private, and continuously accessible** solution that makes managing everyday home life simpler and more transparent.
 
+---
+
+
+### Get webapp started
+```bash
+source .venv/bin/activate
+
+python manage.py runserver 0.0.0.0:8000
 ```
+
+---
+### Setting up startup on boot 
+```bash
+sudo nano /etc/systemd/system/household-portal.service
+```
+```bash
+[Unit]
+Description=Household Portal Django Application
+After=network.target
+
+[Service]
+User=cheese
+Group=cheese
+WorkingDirectory=/home/cheese/household-portal
+ExecStart=/home/cheese/household-portal/.venv/bin/python manage.py runserver 0.0.0.0:8000
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+```
+```bash
+sudo systemctl daemon-reload
+sudo systemctl enable household-portal
+sudo systemctl start household-portal
+```
+```bash
+sudo systemctl status household-portal
+```
+
+
+
+
+
+
+
