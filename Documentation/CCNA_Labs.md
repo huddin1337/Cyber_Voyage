@@ -1,9 +1,8 @@
-# Networking Lab Documentation
 
 ---
-## Cisco Packet Tracer Lab 
+# Cisco Packet Tracer Lab 
 
-### HSrp Configuration
+## Day 29 HSrp Configuration
 <img width="776" height="585" alt="{2FF46B09-3B18-4005-B340-DDF5D4CDA076}" src="https://github.com/user-attachments/assets/d2911f03-c007-42fc-9a57-b5bb57594c9e" />
 
 
@@ -32,11 +31,67 @@ Now I will configure HSRP v2 on R1 and R2.
 4. standby 1 prio 200 — Raises R1's priority to 200 (above the default 100) so it wins the Active router election over R2.
 5. standby 1 preempt — Allows R1 to reclaim the Active gateway role from R2 whenever R1 recovers from an outage.
 
+---
+
+## Day 32 IPV6 Configuration
+<img width="1451" height="845" alt="{13788918-32ED-4FE1-9C4A-FBC98633CAA0}" src="https://github.com/user-attachments/assets/7816abea-8755-4c21-badd-b27c6f4a2ee7" />
+
+<table>
+  <tr> 
+     <th>Use EUI-64 to configure IPv6 addresses on G0/1 of R1/R2
+      *Before configuring the addresses, calculate the EUI-64 interface ID that will be generated on each interface. 
+     </th>
+   </tr>
+   
+   <tr>
+   <td>
+      
+   | Steps | Img | 
+   |--|--|
+   | 1. sdadad <br> 2. hsdhhajda | <img width="741" height="296" alt="image" src="https://github.com/user-attachments/assets/ea74e26f-e76e-46b8-90ed-22c00f76fd89" />|
+
+   </td></tr> </table>
+
+
 
 
 
 ---
-## GNS3 Labs
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+```
+---
+
+# GNS3 Labs
 
 
 ### Networking Concepts - Part One
