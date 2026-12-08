@@ -48,8 +48,9 @@ Now I will configure HSRP v2 on R1 and R2.
       
    | Steps | Img | 
    |--|--|
-   | To use EUI64, we'll take the <br> MAC address that we obtained <br> from the interface G0/1. <br> 1. split mac in half <br> 2. add "FFFE" in the middle <br> 3. change the 7th bit inverted <br> 4. add network prefix | <img width="472" height="274" alt="{D6441263-BDB0-4591-B2EB-ECCCEA338003}" src="https://github.com/user-attachments/assets/7c139774-debd-45d4-8a7e-20f854297d0a" />
+   | To use EUI64, we'll take the <br> MAC address that we obtained <br> from the interface G0/1. <br> 1. split mac in half <br> 2. add "FFFE" in the middle <br> 3. change the 7th bit inverted <br> 4. add network prefix | <img width="472" height="274" alt="{D6441263-BDB0-4591-B2EB-ECCCEA338003}" src="https://github.com/user-attachments/assets/7c139774-debd-45d4-8a7e-20f854297d0a" />|
 
+   |sub 1 | sub2 |
    
    </td></tr> </table>
 
